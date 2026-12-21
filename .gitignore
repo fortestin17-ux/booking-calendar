@@ -1,0 +1,6 @@
+node_modules/
+# generated at build time by scripts/write-env.mjs
+env.js
+.env
+.dev.vars
+.wrangler/

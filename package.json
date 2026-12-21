@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node scripts/write-env.mjs",
+    "test": "node scripts/check-summary-languages.mjs && node scripts/check-booking-import.mjs"
+  }
+}
